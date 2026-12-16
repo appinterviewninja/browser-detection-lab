@@ -1,0 +1,2435 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>Browser Detection Lab — что видит браузер при демонстрации экрана</title><meta name="description" content="Бесплатный локальный веб-стенд для проверки, что видит браузер: захват экрана, потеря фокуса, скрытие вкладки, перехват клавиш и уход курсора. Протестируйте приложение перед созвоном в Zoom, Meet, Teams, Телемосте и прокторинге."><meta name="robots" content="index, follow"><meta property="og:site_name" content="Interview Ninja"><meta property="og:locale" content="ru_RU"><meta property="og:type" content="website"><meta property="og:title" content="Browser Detection Lab — что видит браузер при демонстрации экрана"><meta property="og:description" content="Бесплатный локальный веб-стенд для проверки, что видит браузер: захват экрана, потеря фокуса, скрытие вкладки, перехват клавиш и уход курсора. Протестируйте приложение перед созвоном в Zoom, Meet, Teams, Телемосте и прокторинге."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Browser Detection Lab — что видит браузер при демонстрации экрана"><meta name="twitter:description" content="Бесплатный локальный веб-стенд для проверки, что видит браузер: захват экрана, потеря фокуса, скрытие вкладки, перехват клавиш и уход курсора. Протестируйте приложение перед созвоном в Zoom, Meet, Teams, Телемосте и прокторинге."><link rel="alternate" type="application/rss+xml" title="Interview Ninja" href="https://interview-ninja.com/rss.xml"><link rel="canonical" href="https://interview-ninja.com/browser-detection-lab"><meta property="og:url" content="https://interview-ninja.com/browser-detection-lab"><meta property="og:image" content="https://interview-ninja.com/static/images/social-card.png"><meta name="twitter:image" content="https://interview-ninja.com/static/images/social-card.png"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"https://interview-ninja.com/browser-detection-lab#webpage","@type":"WebPage","about":{"@id":"https://interview-ninja.com/browser-detection-lab#lab"},"breadcrumb":{"@id":"https://interview-ninja.com/browser-detection-lab#breadcrumb"},"description":"Бесплатный локальный веб-стенд для проверки, что видит браузер: захват экрана, потеря фокуса, скрытие вкладки, перехват клавиш и уход курсора. Протестируйте приложение перед созвоном в Zoom, Meet, Teams, Телемосте и прокторинге.","inLanguage":"ru","isPartOf":{"@id":"https://interview-ninja.com/#website"},"mainEntity":{"@id":"https://interview-ninja.com/browser-detection-lab#lab"},"name":"Browser Detection Lab — что видит браузер при демонстрации экрана","url":"https://interview-ninja.com/browser-detection-lab"},{"@id":"https://interview-ninja.com/browser-detection-lab#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"https://interview-ninja.com/","name":"Главная","position":1},{"@type":"ListItem","item":"https://interview-ninja.com/browser-detection-lab","name":"Browser Detection Lab","position":2}]},{"@id":"https://interview-ninja.com/#organization","@type":"Organization","alternateName":["Interview Ninja V3","Интервью Ниндзя"],"disambiguatingDescription":"Российский сервис Interview Ninja (interview-ninja.com) — десктопный невидимый ИИ-помощник (ИИ-суфлёр, AI interview copilot) для прохождения технических собеседований на Windows с оплатой в рублях российскими картами (МИР, Visa, MasterCard), СБП, SberPay, Mir Pay и T-Pay и работой без VPN. Не связан с зарубежными сайтами interview.ninja, interview-ninja.app, interviewninja.co, interviews.ninja, neenja.ai и ninja-ai.in.","logo":{"@type":"ImageObject","url":"https://interview-ninja.com/static/logo/app-icon.svg"},"name":"Interview Ninja","sameAs":["https://t.me/interview_ninja_channel","https://dzen.ru/id/6b0d39fcfa3c8e19822c2cf8","https://vk.com/club244025681","https://www.youtube.com/@InterviewNinjaApp","https://rutube.ru/channel/83783677/","https://www.instagram.com/interview.ninja/"],"url":"https://interview-ninja.com/"},{"@id":"https://interview-ninja.com/browser-detection-lab#lab","@type":"WebApplication","alternateName":["Проверка демонстрации экрана в браузере","Что видит браузер — стенд проверки приложений","Тест прокторинга и потери фокуса вкладки"],"applicationCategory":"UtilitiesApplication","browserRequirements":"Chrome, Edge, Firefox или другой современный браузер с поддержкой getDisplayMedia","description":"Бесплатный локальный веб-стенд для проверки, что видит браузер: захват экрана, потеря фокуса, скрытие вкладки, перехват клавиш и уход курсора. Протестируйте приложение перед созвоном в Zoom, Meet, Teams, Телемосте и прокторинге.","featureList":["Проверка захвата всего экрана и отдельного окна через getDisplayMedia вживую и на стоп-кадре","Отслеживание потери фокуса окна (blur/focus) и скрытия вкладки (visibilitychange)","Контроль утечки нажатий клавиш, модификаторов и сочетаний без записи обычных символов в журнал","Фиксация кликов, прокрутки, вставки из буфера обмена и ухода указателя за границы страницы (pointerleave)","Проверка Pointer Lock, списка доступных медиаустройств, изменений DOM, postMessage и задержек таймера","Полная сетевая изоляция (CSP connect-src 'none') и локальный экспорт технического отчёта JSON v9"],"inLanguage":"ru","isAccessibleForFree":true,"name":"Browser Detection Lab","offers":{"@type":"Offer","availability":"https://schema.org/InStock","price":"0","priceCurrency":"RUB","url":"https://interview-ninja.com/browser-detection-lab"},"operatingSystem":"Any (Web Browser)","publisher":{"@id":"https://interview-ninja.com/#organization"},"screenshot":"https://interview-ninja.com/static/images/social-card.png","url":"https://interview-ninja.com/browser-detection-lab"},{"@id":"https://interview-ninja.com/browser-detection-lab#faq","@type":"FAQPage","inLanguage":"ru","mainEntity":[{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Нет. Экран, нажатия клавиш и отчёт остаются в браузере. Политика Content-Security-Policy connect-src 'none' блокирует сетевые запросы из стенда. Сторонних счётчиков и Вебвизора здесь нет. Если вы разрешили аналитику, при открытии страницы сервер может учесть источник перехода. Видеопоток, введённые символы и буфер обмена в JSON-отчёт не попадают."},"name":"Отправляет ли Browser Detection Lab экран, нажатия клавиш или отчёты на сервер?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Перейдите на вкладку «Захват», нажмите «Выбрать источник» и по очереди проверьте показ всего монитора и отдельного окна браузера. Разместите проверяемое приложение поверх окна, при зеркальном повторении страницы нажмите «Стоп-кадр» и спокойно осмотрите изображение: видны ли окно, рамка, меню или курсор. Затем повторите быстрый тест на пробном звонке в нужном клиенте видеосвязи."},"name":"Как проверить, видно ли приложение при демонстрации экрана в Zoom, Google Meet, Teams или Яндекс Телемосте?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Веб-страница получает события потери фокуса (blur/focus), скрытия вкладки (visibilitychange), ухода указателя за пределы окна (pointerleave), изменения размеров viewport, вставки из буфера обмена (paste) и дошедшие до вкладки нажатия клавиш или клики. При этом сам браузер не видит список процессов ОС и не может по одному событию определить, какое именно приложение вы открыли."},"name":"Что именно видит сайт или браузерный прокторинг, когда я переключаюсь на другое окно?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"На опубликованной странице микрофон принудительно заблокирован HTTP-заголовком Permissions-Policy: microphone=() ради приватности проверки. Поэтому значение MIC 0 означает запрет доступа на уровне политики страницы, а не отсутствие физического микрофона в системе. Камера политикой разрешена для проверки списка устройств, но автоматически не включается."},"name":"Почему в разделе «Устройства» микрофон показывает 0?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Нет. Нулевые счётчики показывают, что браузерная страница не зафиксировала утечку фокуса, ввода, указателя или видимость окна в выбранном вами захвате getDisplayMedia. Но обычная веб-страница не проверяет поведение нативных программ с правами операционной системы и системных клиентов прокторинга — для них нужны отдельные проверки в реальной среде."},"name":"Что означает нулевой счётчик в Browser Detection Lab — это полная гарантия невидимости?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Захват одной вкладки не показывает внешние окна, поэтому для честной проверки нужно протестировать и весь монитор, и отдельное окно браузера. Когда вы шарите монитор с открытым стендом, возникает «бесконечное зеркало» — кнопка «Стоп-кадр» фиксирует один статичный кадр на холсте, чтобы вы без спешки проверили, нет ли в кадре окна, теней, всплывающих меню или курсора."},"name":"Зачем проверять и весь экран, и отдельное окно, и чем полезен «Стоп-кадр»?"},{"@type":"Question","acceptedAnswer":{"@type":"Answer","text":"Да, именно для этого мы сделали Browser Detection Lab открытым и бесплатным. Вы можете заранее убедиться, что окно Interview Ninja и его виртуальный курсор исключены из захвата экрана Windows, а работа с подсказками или управление с телефона по QR-коду не забирают фокус у браузерного окна звонка или платформы лайвкодинга."},"name":"Подходит ли стенд для проверки ИИ-помощника Interview Ninja перед техническим собеседованием?"}]}]}</script>
+    <style>
+      :root {
+        font:
+          14px/1.45 "Segoe UI",
+          system-ui,
+          sans-serif;
+        color: #eceef3;
+        background: #17191e;
+        color-scheme: dark;
+        --muted: #a7adbb;
+        --line: #363b47;
+        --accent: #fed45e;
+        --warn: #ffb36a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      button,
+      input,
+      select {
+        font: inherit;
+      }
+      button,
+      select {
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        background: #282d37;
+        color: inherit;
+        padding: 7px 10px;
+        min-height: 34px;
+      }
+      button {
+        cursor: pointer;
+      }
+      button:hover {
+        border-color: #9da6ba;
+      }
+      button:disabled {
+        opacity: 0.45;
+        cursor: default;
+      }
+      button.primary {
+        background: var(--accent);
+        color: #211c10;
+        border-color: var(--accent);
+        font-weight: 650;
+      }
+      button[aria-pressed="true"] {
+        border-color: var(--accent);
+        color: var(--accent);
+      }
+      :focus-visible {
+        outline: none;
+      }
+      :focus-visible:not(input):not(textarea):not(select) {
+        border-color: var(--accent);
+      }
+      input:focus, textarea:focus, select:focus { outline: none; box-shadow: none; }
+      a {
+        color: var(--accent);
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: 19px;
+      }
+      h2 {
+        font-size: 15px;
+      }
+      h3 {
+        font-size: 14px;
+        margin-bottom: 4px;
+      }
+      small,
+      .muted {
+        color: var(--muted);
+      }
+      [hidden] {
+        display: none !important;
+      }
+      .app {
+        height: 100dvh;
+        display: grid;
+        grid-template-rows: auto auto auto auto minmax(0, 1fr) auto;
+        gap: 10px;
+        padding: 14px;
+        overflow: hidden;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+      .privacy-warning {
+        padding: 7px 10px;
+        border: 1px solid var(--warn);
+        border-radius: 7px;
+        font-size: 12px;
+        max-height: 90px;
+        overflow: auto;
+      }
+      .capture-spacing {
+        margin-top: 10px;
+      }
+      #captureResult {
+        margin-top: 8px;
+      }
+      .spread {
+        justify-content: space-between;
+      }
+      .top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .top-title {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+      }
+      .wordmark {
+        display: inline-flex;
+        align-items: center;
+        font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 18px;
+        font-weight: 500;
+        letter-spacing: -0.5px;
+        color: #f8f4ff;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .wordmark:focus-visible {
+        color: var(--accent);
+        text-decoration: underline;
+        text-underline-offset: 4px;
+      }
+      @media (max-width: 700px) {
+        .wordmark { font-size: 16px; }
+      }
+      .top small {
+        display: block;
+      }
+      .toolbar {
+        padding: 10px;
+        background: #20242c;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+      }
+      .toolbar label {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .toolbar input {
+        width: 180px;
+        min-width: 0;
+        border: 1px solid var(--line);
+        border-radius: 7px;
+        background: #17191e;
+        color: inherit;
+        padding: 7px 9px;
+      }
+      .toolbar select {
+        max-width: 300px;
+      }
+      .keyboard {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 3px 12px;
+        margin-bottom: 10px;
+        overflow-wrap: anywhere;
+        max-height: 120px;
+        overflow-y: auto;
+      }
+      .keyboard small {
+        grid-column: 1 / -1;
+      }
+      .clock {
+        font:
+          600 20px Consolas,
+          monospace;
+        color: var(--accent);
+        white-space: nowrap;
+      }
+      .metrics {
+        display: grid;
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+        gap: 8px;
+      }
+      .metric {
+        background: #20242c;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        padding: 9px 12px;
+        min-width: 0;
+      }
+      .metric strong {
+        font-size: 26px;
+        line-height: 1.15;
+        display: block;
+      }
+      .metric small {
+        display: none;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .metric[data-active="true"] {
+        border-color: #ff7777;
+        background: #382328;
+      }
+      .metric.caution[data-active="true"] {
+        border-color: #9c6f41;
+        background: #30291f;
+      }
+      .metric.caution[data-active="true"] strong {
+        color: var(--warn);
+      }
+      .metric[data-active="true"] strong {
+        color: #ff7777;
+      }
+      .workspace {
+        display: grid;
+        grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+        gap: 10px;
+        min-height: 0;
+      }
+      .panel {
+        border: 1px solid var(--line);
+        background: #20242c;
+        border-radius: 10px;
+        min-width: 0;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+      }
+      .panel-head {
+        padding: 10px 12px;
+        border-bottom: 1px solid var(--line);
+        flex-shrink: 0;
+      }
+      .tabs {
+        display: flex;
+        gap: 6px;
+      }
+      .scroll {
+        overflow: auto;
+        min-height: 0;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+      }
+      .pane {
+        padding: 12px;
+        flex: 1;
+      }
+      .pane p {
+        margin-bottom: 10px;
+      }
+      .test-zone {
+        border: 1px dashed #68748a;
+        border-radius: 8px;
+        padding: 14px;
+        min-height: 200px;
+        flex: 1;
+        display: grid;
+        align-content: center;
+        margin: 10px 0;
+        background: #1b1e25;
+      }
+      .test-zone strong {
+        font-size: 18px;
+      }
+      .test-zone p {
+        margin: 4px 0;
+        color: var(--muted);
+      }
+      #work {
+        display: flex;
+        flex-direction: column;
+      }
+      .state {
+        font-size: 12px;
+        color: var(--muted);
+        overflow-wrap: anywhere;
+      }
+      .verdict {
+        border-left: 3px solid #8c96ab;
+        padding: 6px 10px;
+        margin-bottom: 10px;
+      }
+      .verdict[data-active="true"] {
+        border-color: #ff7777;
+        background: #382328;
+      }
+      .event[data-kind="critical"] .kind {
+        color: #ff7777;
+        font-weight: 700;
+      }
+      .event[data-kind="critical"] {
+        background: #382328;
+      }
+      .verdict strong {
+        display: block;
+      }
+      .verdict p {
+        font-size: 12px;
+        color: var(--muted);
+        margin: 3px 0 0;
+      }
+      .log {
+        flex: 1;
+        padding: 0 12px;
+      }
+      .event {
+        display: grid;
+        grid-template-columns: 58px 75px minmax(0, 1fr);
+        gap: 8px;
+        padding: 8px 0;
+        border-bottom: 1px solid #303540;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+      }
+      .event time {
+        color: var(--muted);
+        font-family: Consolas, monospace;
+      }
+      .event small {
+        display: block;
+      }
+      .event[data-kind="signal"] .kind,
+      .event[data-kind="error"] .kind {
+        color: var(--warn);
+      }
+      .event[data-kind="indirect"] .kind {
+        color: #c2b2f7;
+      }
+      .empty {
+        padding: 22px 0;
+        color: var(--muted);
+      }
+      .preview {
+        height: clamp(200px, 45vh, 600px);
+        background: #101216;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        margin: 10px 0;
+      }
+      .preview > * {
+        grid-area: 1/1;
+        max-width: 100%;
+        max-height: 100%;
+        min-height: 0;
+      }
+      .preview video,
+      .preview canvas {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      .preview p {
+        text-align: center;
+        padding: 20px;
+        color: var(--muted);
+      }
+      .notice {
+        padding: 9px 10px;
+        background: #2b2830;
+        border-radius: 7px;
+        font-size: 12px;
+        margin-top: 8px;
+      }
+      .checks article {
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .checks p,
+      .checks li {
+        font-size: 13px;
+        color: var(--muted);
+      }
+      .checks ol {
+        padding-left: 20px;
+      }
+      .support {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 5px;
+        margin: 10px 0;
+      }
+      .support span {
+        padding: 5px 8px;
+        border: 1px solid var(--line);
+        border-radius: 5px;
+        font-size: 12px;
+      }
+      .footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      @media (max-width: 1000px) {
+        .app {
+          padding: 8px;
+          gap: 7px;
+        }
+        .toolbar {
+          padding: 7px;
+        }
+        .metric {
+          padding: 7px;
+        }
+        .metric strong {
+          font-size: 22px;
+        }
+        .metric small {
+          font-size: 10px;
+        }
+        .top small {
+          display: none;
+        }
+        .toolbar select {
+          max-width: 220px;
+        }
+      }
+      @media (max-width: 650px) {
+        .workspace {
+          grid-template-columns: 1fr;
+          grid-template-rows: minmax(0, 1fr) minmax(0, 1fr);
+        }
+        .metrics {
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 4px;
+        }
+        .metric {
+          padding: 4px 8px;
+        }
+        .metric strong {
+          display: inline;
+          font-size: 18px;
+          margin-right: 8px;
+        }
+        .metric small {
+          display: inline;
+        }
+        .top h1 {
+          font-size: 14px;
+        }
+        .toolbar label {
+          font-size: 12px;
+        }
+        .toolbar select {
+          max-width: 180px;
+        }
+        .footer #support {
+          display: none;
+        }
+        .pane {
+          padding: 8px;
+        }
+        .panel-head {
+          padding: 7px;
+        }
+      }
+      @media (max-height: 650px) and (min-width: 651px) {
+        .app {
+          gap: 6px;
+          padding: 8px;
+        }
+        .top small {
+          display: none;
+        }
+        .metric {
+          padding: 5px 10px;
+        }
+        .metric strong {
+          font-size: 22px;
+        }
+        .panel-head {
+          padding: 7px 10px;
+        }
+        .toolbar {
+          padding: 6px;
+        }
+        .footer {
+          font-size: 10px;
+        }
+      }
+      @media (max-height: 500px) {
+        .metric strong {
+          display: inline;
+          font-size: 18px;
+          margin-left: 8px;
+        }
+        .metric small {
+          display: none;
+        }
+        .panel-head {
+          max-height: 45%;
+          overflow: auto;
+        }
+        .tabs {
+          flex-shrink: 0;
+          max-height: none;
+        }
+        .tabs button {
+          padding: 5px;
+          font-size: 12px;
+        }
+        .footer {
+          display: none;
+        }
+        .app {
+          grid-template-rows: auto auto auto auto minmax(0, 1fr);
+        }
+      }
+      .verdict[data-warning="true"] {
+        border-color: var(--warn);
+        background: #30291f;
+      }
+      .footer-actions {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      .guide-jump {
+        color: var(--accent);
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .guide-jump:hover,
+      .guide-jump:focus-visible {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .lab-seo {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 40px 20px 56px;
+        border-top: 1px solid var(--line);
+        display: grid;
+        gap: 40px;
+        line-height: 1.6;
+      }
+      .lab-seo:focus {
+        outline: none;
+      }
+      .faq-list summary:focus-visible,
+      .guide-jump:focus-visible,
+      .legal-links a:focus-visible,
+      .seo-cta:focus-visible,
+      .hint:focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 2px;
+        border-radius: 4px;
+      }
+      .seo-cta.primary:focus-visible {
+        outline: 2px solid #f8f4ff;
+        outline-offset: 2px;
+      }
+      .seo-block {
+        display: grid;
+        gap: 16px;
+      }
+      .seo-eyebrow {
+        font-family: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+      .lab-seo h2 {
+        font-size: 24px;
+        line-height: 1.25;
+        color: #f8f4ff;
+      }
+      .lab-seo h3 {
+        font-size: 16px;
+        line-height: 1.35;
+        color: #f8f4ff;
+        margin-bottom: 6px;
+      }
+      .seo-lead {
+        color: #d6dbe6;
+        max-width: 78ch;
+        font-size: 15px;
+      }
+      .seo-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .seo-grid-2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .seo-card {
+        background: #20242c;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 16px;
+        display: grid;
+        gap: 8px;
+        align-content: start;
+        min-width: 0;
+      }
+      .seo-card p,
+      .seo-card li {
+        color: #cfd4e0;
+        font-size: 13.5px;
+      }
+      .seo-badge {
+        display: inline-block;
+        width: fit-content;
+        font-size: 11px;
+        font-weight: 600;
+        padding: 2px 8px;
+        border-radius: 999px;
+        border: 1px solid var(--line);
+        color: var(--muted);
+        background: #17191e;
+      }
+      .seo-badge.critical {
+        border-color: #ff7777;
+        color: #ff9c9c;
+        background: #382328;
+      }
+      .seo-badge.signal {
+        border-color: #9c6f41;
+        color: var(--warn);
+        background: #30291f;
+      }
+      .seo-badge.accent {
+        border-color: rgba(254, 212, 94, 0.5);
+        color: var(--accent);
+      }
+      .seo-steps {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .seo-step {
+        background: #20242c;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 16px;
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr);
+        gap: 12px;
+        align-items: start;
+      }
+      .seo-step-num {
+        width: 28px;
+        height: 28px;
+        border-radius: 999px;
+        background: rgba(254, 212, 94, 0.14);
+        border: 1px solid rgba(254, 212, 94, 0.45);
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 13px;
+        display: grid;
+        place-items: center;
+      }
+      .seo-list {
+        margin: 0;
+        padding-left: 18px;
+        display: grid;
+        gap: 6px;
+      }
+      .seo-product {
+        background: linear-gradient(180deg, #222731 0%, #1d2129 100%);
+        border: 1px solid rgba(254, 212, 94, 0.35);
+        border-radius: 12px;
+        padding: 22px;
+        display: grid;
+        gap: 16px;
+      }
+      .seo-cta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+      }
+      .seo-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 40px;
+        padding: 9px 16px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 14px;
+        text-decoration: none;
+        border: 1px solid var(--line);
+        background: #282d37;
+        color: #eceef3;
+      }
+      .seo-cta:hover,
+      .seo-cta:focus-visible {
+        border-color: #9da6ba;
+      }
+      .seo-cta.primary {
+        background: var(--accent);
+        color: #211c10;
+        border-color: var(--accent);
+      }
+      .seo-cta.primary:hover,
+      .seo-cta.primary:focus-visible {
+        background: #ffdf7d;
+        border-color: #ffdf7d;
+      }
+      .faq-list {
+        display: grid;
+        gap: 10px;
+      }
+      .faq-list details {
+        background: #20242c;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        padding: 14px 16px;
+      }
+      .faq-list summary {
+        cursor: pointer;
+        font-weight: 600;
+        font-size: 15px;
+        color: #f8f4ff;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+      }
+      .faq-list summary::-webkit-details-marker {
+        display: none;
+      }
+      .faq-list summary::after {
+        content: "+";
+        color: var(--accent);
+        font-size: 18px;
+        line-height: 1;
+        flex-shrink: 0;
+      }
+      .faq-list details[open] summary::after {
+        content: "−";
+      }
+      .faq-answer {
+        margin-top: 10px;
+        padding-top: 10px;
+        border-top: 1px solid rgba(255, 255, 255, 0.07);
+        color: #cfd4e0;
+        font-size: 14px;
+      }
+      .site-footer {
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 20px 20px 36px;
+        border-top: 1px solid var(--line);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px 24px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .legal-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 18px;
+      }
+      .legal-links a {
+        color: var(--muted);
+        text-decoration: none;
+      }
+      .legal-links a:hover,
+      .legal-links a:focus-visible {
+        color: var(--accent);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      @media (max-width: 900px) {
+        .seo-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+      @media (max-width: 650px) {
+        .lab-seo {
+          padding: 28px 14px 40px;
+          gap: 28px;
+        }
+        .lab-seo h2 {
+          font-size: 20px;
+        }
+        .seo-grid,
+        .seo-grid-2,
+        .seo-steps {
+          grid-template-columns: 1fr;
+        }
+        .seo-product {
+          padding: 16px;
+        }
+        .site-footer {
+          padding: 18px 14px 28px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+    <div class="app">
+      <header class="top">
+        <div class="top-title">
+          <a class="wordmark" href="https://interview-ninja.com/" data-lab-destination aria-label="Interview Ninja — на главную"><span>Interview Ninja</span></a>
+          <h1>Browser Detection Lab — что видит браузер</h1>
+        </div>
+        <div class="row">
+          <span id="clock" class="clock">00:00</span
+          ><span class="state">F11 — на весь экран</span
+          ><button
+            id="export"
+            title="Скачать все красные и оранжевые сигналы, последние 500 остальных событий и накопленные счётчики. Сигналы сохраняются до сброса. Текст, буфер, кадры, имена и ID устройств не экспортируются. Данные не отправляются в сеть."
+          >
+            Экспорт JSON
+          </button>
+        </div>
+      </header>
+      <p
+        class="privacy-warning"
+        role="note"
+        aria-label="Приватность проверки"
+        tabindex="0"
+      >
+        <strong
+          >Используйте тестовые данные, не вводите пароли и секреты.</strong
+        >
+        Доставленные странице клавиши и выбранный экран видны здесь. Данные
+        наблюдения не отправляются в сеть и хранятся в памяти вкладки; JSON
+        скачивается только по кнопке, без текста и кадров, но с сочетаниями
+        клавиш и сведениями о браузере. Само открытие страницы может попасть в
+        журнал сервера с IP-адресом.
+      </p>
+      <section class="toolbar row spread" aria-label="Управление прогоном">
+        <div class="row">
+          <label
+            >Приложение
+            <input
+              id="appName"
+              maxlength="80"
+              placeholder="Название и версия"
+              aria-label="Название проверяемого приложения"
+          /></label>
+        </div>
+        <div class="row">
+          <span id="phase" role="status">Наблюдение включено</span
+          ><button
+            id="start"
+            title="Очистить журнал и счётчики. Перед сбросом при необходимости сохраните JSON."
+            class="primary"
+          >
+            Сбросить</button
+          ><button
+            id="stop"
+            title="Остановить накопление событий до возобновления. Собранные счётчики сохраняются."
+          >
+            Приостановить
+          </button>
+        </div>
+      </section>
+      <section
+        id="metrics"
+        class="metrics"
+        aria-label="Сигналы текущего прогона"
+      ></section>
+      <div class="workspace">
+        <section class="panel" aria-label="Рабочая область">
+          <nav class="panel-head tabs" aria-label="Разделы лаборатории">
+            <button data-pane="work" aria-pressed="true">Поле проверки</button
+            ><button data-pane="capture" aria-pressed="false">Захват</button>
+          </nav>
+          <div id="work" class="pane scroll">
+            <div
+              id="testZone"
+              title="Разместите приложение над этой областью и выполняйте действия в нём. Перед проверкой разверните браузер через F11 и сбросьте счётчики. События, предназначенные приложению, но дошедшие сюда, могут означать утечку. Работа с кнопками стенда исключена из предупреждений."
+              class="test-zone"
+              tabindex="0"
+              aria-label="Тестовая область клавиатуры и мыши"
+            >
+              <strong>Тестовая область</strong>
+              <p>
+                Клавиши и сочетания перехватываются постоянно. Смотрите панель
+                клавиатуры и журнал справа. Tab, Escape и F11 сохраняют обычное
+                действие; системные команды браузера могут не перехватываться.
+              </p>
+              <span id="liveState" class="state"></span>
+            </div>
+            <div class="row">
+              <button
+                id="pointerLock"
+                title="Дополнительная проверка фиксации указателя. Escape освобождает мышь. Выход фиксируется как серьёзный сигнал."
+              >
+                Фиксация мыши
+              </button>
+              <button
+                id="devices"
+                title="Сравнить количество доступных аудио/видеоустройств. Камера и микрофон не включаются. Это не определяет, какое приложение использует микрофон."
+              >
+                Устройства
+              </button>
+            </div>
+            <p id="deviceState" class="state">Устройства не проверены</p>
+            <p class="state">
+              На опубликованной странице микрофон запрещён: MIC может быть 0
+              из-за политики доступа, а не отсутствия устройства. Камера
+              разрешена политикой, но автоматически не включается.
+            </p>
+          </div>
+          <div id="capture" class="pane scroll" hidden>
+            <div class="row">
+              <button
+                id="captureStart"
+                title="По очереди проверьте монитор и окно браузера. Захват вкладки не проверяет внешние окна. После выбора источника сбросьте счётчики: системный диалог может вызвать потерю фокуса."
+              >
+                Выбрать источник</button
+              ><button id="captureStop" disabled>Остановить захват</button
+              ><button id="freeze" disabled>Стоп-кадр</button
+              ><button id="live" disabled>Вживую</button>
+            </div>
+            <div
+              class="preview"
+              title="Оцените изображение: видны ли окна, меню, курсор или рамка приложения? При зеркальном повторении страницы используйте стоп-кадр. Оценка ручная, автоматического распознавания нет."
+            >
+              <video id="video" autoplay muted playsinline hidden></video
+              ><canvas id="frame" hidden></canvas>
+              <p id="placeholder">Выберите источник захвата</p>
+            </div>
+            <div id="captureMeta" class="state">
+              Источник не выбран · захват не проверен
+            </div>
+
+            <div class="row capture-spacing">
+              <button data-result="visible" disabled>Видно</button
+              ><button data-result="hidden" disabled>Не видно</button
+              ><button data-result="unclear" disabled>Неясно</button>
+            </div>
+            <p id="captureResult" class="state" role="status">
+              Ручная оценка не задана.
+            </p>
+          </div>
+        </section>
+        <section class="panel" aria-label="Результаты и журнал">
+          <div class="panel-head">
+            <div id="verdict" class="verdict">
+              <strong id="verdictTitle">Наблюдение запускается</strong>
+            </div>
+            <div
+              class="notice keyboard"
+              aria-label="Клавиатура"
+              title="Нажатия, отпускания, удерживаемые клавиши и последнее сочетание. Обычные символы видны здесь; в журнале и JSON они скрыты. При потере фокуса и паузе удержание очищается. isTrusted не доказывает физическое нажатие человеком."
+            >
+              <div id="pressedKey">Нажато: —</div>
+              <div id="releasedKey">Отпущено: —</div>
+              <div id="heldKeys">Удерживаются: —</div>
+              <div id="keyCombo">Последнее сочетание: —</div>
+            </div>
+            <div class="row spread">
+              <h2>Журнал <small id="eventCount">0</small></h2>
+              <label class="state"
+                >Показать
+                <select id="filter">
+                  <option value="all" selected>Все события</option>
+                  <option value="error">Ошибки</option>
+                  <option value="critical">Красные сигналы</option>
+                  <option value="signals">Красные и оранжевые сигналы</option>
+                </select></label
+              >
+            </div>
+            <p
+              id="coverage"
+              title="Все пассивные проверки включены. Захват требует выбора источника и ручной оценки. Фиксация мыши запускается кнопкой. Непроверенная возможность не считается успешно пройденной."
+              class="state"
+            ></p>
+          </div>
+          <div
+            id="log"
+            class="log scroll"
+            tabindex="0"
+            aria-label="Журнал событий"
+          ></div>
+        </section>
+      </div>
+      <div class="footer">
+        <span id="health">Наблюдение готово</span>
+        <span class="footer-actions">
+          <a class="guide-jump" href="#lab-guide">О стенде и FAQ ↓</a>
+          <span class="hint" tabindex="0" id="support">Проверки ⓘ</span>
+        </span>
+      </div>
+    </div>
+    <article id="lab-guide" class="lab-seo" tabindex="-1" aria-labelledby="lab-guide-title">
+      <section class="seo-block">
+        <p class="seo-eyebrow">01 / ВОЗМОЖНОСТИ СТЕНДА</p>
+        <h2 id="lab-guide-title">Что именно проверяет Browser Detection Lab</h2>
+        <p class="seo-lead">
+          Browser Detection Lab — бесплатный локальный веб-стенд, который в реальном времени показывает, какие сигналы и кадры демонстрации экрана получает обычная браузерная вкладка. Подходит для проверки поведения любых приложений, оверлеев и ИИ-помощников перед онлайн-собеседованием, созвоном с демонстрацией экрана или браузерным прокторингом.
+        </p>
+        <div class="seo-grid">
+          <div class="seo-card">
+            <span class="seo-badge critical">Красный сигнал</span>
+            <h3>Потеря фокуса окна (blur / focus)</h3>
+            <p>Фиксирует момент, когда активный фокус уходит со вкладки браузера на другое окно, адресную строку или системный диалог. Счётчик сохраняется даже после возврата фокуса, а журнал записывает длительность отсутствия.</p>
+          </div>
+          <div class="seo-card">
+            <span class="seo-badge critical">Красный сигнал</span>
+            <h3>Скрытие вкладки (visibilitychange)</h3>
+            <p>Показывает, когда браузер сообщает странице, что вкладка свернута или перекрыта другой вкладкой. Помогает убедиться, что работа с нужным инструментом не переключает активную вкладку.</p>
+          </div>
+          <div class="seo-card">
+            <span class="seo-badge signal">Оранжевый сигнал</span>
+            <h3>Утечка клавиш и сочетаний (keydown / keyup)</h3>
+            <p>Перехватывает нажатия, отпускания, удерживаемые модификаторы (Ctrl, Alt, Shift, Meta) и обрыв последовательности клавиш. Обычные символы отображаются только на экране и не сохраняются в журнал и JSON.</p>
+          </div>
+          <div class="seo-card">
+            <span class="seo-badge signal">Оранжевый сигнал</span>
+            <h3>Ввод, клики и буфер обмена</h3>
+            <p>Регистрирует клики мыши, прокрутку тестовой области, события ввода и вставки из буфера обмена (paste, copy, cut) без сохранения самого текста. Помогает заметить, если клики по стороннему окну «пробиваются» в браузер.</p>
+          </div>
+          <div class="seo-card">
+            <span class="seo-badge signal">Оранжевый сигнал</span>
+            <h3>Уход указателя со страницы (pointerleave)</h3>
+            <p>Считает каждый выход курсора за границы видимой области страницы. Возврат мыши не сбрасывает счётчик — легко проверить, уводит ли управление приложением системный курсор со страницы.</p>
+          </div>
+          <div class="seo-card">
+            <span class="seo-badge critical">Визуальная проверка</span>
+            <h3>Захват экрана (getDisplayMedia) и стоп-кадр</h3>
+            <p>Запускает штатный браузерный захват монитора или окна с предпросмотром вживую и кнопкой «Стоп-кадр». Позволяет спокойно рассмотреть кадр и вручную отметить «Видно», «Не видно» или «Неясно».</p>
+          </div>
+        </div>
+        <div class="seo-grid-2">
+          <div class="seo-card">
+            <span class="seo-badge accent">Дополнительные проверки</span>
+            <h3>Pointer Lock, медиаустройства, DOM и таймеры</h3>
+            <p>В стенде доступны тест фиксации мыши (Pointer Lock с отслеживанием принудительного сброса), снимок числа камер и выходов (enumerateDevices при жёстко отключённом микрофоне), контроль неожиданных изменений DOM, postMessage, resize и задержек таймера.</p>
+          </div>
+          <div class="seo-card">
+            <span class="seo-badge accent">100% локально · connect-src 'none'</span>
+            <h3>Приватность и локальный экспорт JSON v9</h3>
+            <p>Страница изолирована политикой CSP connect-src 'none' — браузер физически не может отправить данные в сеть. Здесь нет счётчиков аналитики, авторизации и localStorage. Кнопка «Экспорт JSON» сохраняет только счётчики и технические события, без текста, буфера и кадров.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-block">
+        <p class="seo-eyebrow">02 / ПОШАГОВАЯ ИНСТРУКЦИЯ</p>
+        <h2>Как проверить приложение за 4 шага</h2>
+        <ol class="seo-steps">
+          <li class="seo-step">
+            <span class="seo-step-num" aria-hidden="true">1</span>
+            <div>
+              <h3>Подготовьте чистый прогон</h3>
+              <p>Откройте браузер на весь экран клавишей F11, при желании укажите название проверяемого приложения и нажмите «Сбросить», чтобы обнулить фоновые события открытия страницы.</p>
+            </div>
+          </li>
+          <li class="seo-step">
+            <span class="seo-step-num" aria-hidden="true">2</span>
+            <div>
+              <h3>Выполните типовые действия поверх тестовой области</h3>
+              <p>Откройте проверяемое приложение или ИИ-помощник над тестовой областью, воспользуйтесь его кнопками, горячими клавишами, прокруткой и копированием. Сравните счётчики потери фокуса, клавиш, кликов и ухода указателя.</p>
+            </div>
+          </li>
+          <li class="seo-step">
+            <span class="seo-step-num" aria-hidden="true">3</span>
+            <div>
+              <h3>Проверьте демонстрацию всего экрана и окна</h3>
+              <p>Перейдите на вкладку «Захват», нажмите «Выбрать источник» и проверьте по очереди весь монитор и отдельное окно браузера. При зеркальном повторении нажмите «Стоп-кадр» и осмотрите кадр на наличие окна, рамки, всплывающих меню и курсора.</p>
+            </div>
+          </li>
+          <li class="seo-step">
+            <span class="seo-step-num" aria-hidden="true">4</span>
+            <div>
+              <h3>Сохраните отчёт или сравните с фоном</h3>
+              <p>Просмотрите журнал с фильтрами по красным и оранжевым сигналам. При необходимости скачайте локальный отчёт «Экспорт JSON» для сравнения разных версий или режимов работы приложения.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section class="seo-block">
+        <p class="seo-eyebrow">03 / СЦЕНАРИИ ПРИМЕНЕНИЯ</p>
+        <h2>Проверка перед созвонами и браузерным прокторингом</h2>
+        <div class="seo-grid-2">
+          <div class="seo-card">
+            <h3>Демонстрация экрана в сервисах видеосвязи</h3>
+            <p>Перед важным созвоном или техническим собеседованием полезно заранее понять, попадают ли сторонние окна в видеопоток. Стенд моделирует браузерный захват экрана, который используют Google Meet, Яндекс Телемост, VK Звонки (VK Teams), Контур.Толк, SaluteJazz (СберДжаз), МТС Линк, DION, TrueConf и веб-клиенты Zoom и Microsoft Teams.</p>
+            <p>Дополнительно рекомендуется повторить короткий тест на пробном звонке в том десктопном клиенте, в котором пройдёт встреча.</p>
+          </div>
+          <div class="seo-card">
+            <h3>Онлайн-тестирование, лайвкодинг и прокторинг в браузере</h3>
+            <p>Платформы для онлайн-экзаменов и лайвкодинга в браузере опираются на стандартные Web API: потерю фокуса окна (blur), скрытие вкладки (visibilitychange), вставку текста (paste), выход курсора за пределы страницы (pointerleave), изменение размеров окна (resize) и вмешательство расширений в DOM.</p>
+            <p>Browser Detection Lab собирает эти сигналы в одном окне, чтобы вы наглядно видели, какие действия остаются незаметными для веб-страницы, а какие оставляют след в журнале событий.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-block">
+        <p class="seo-eyebrow">04 / ГРАНИЦЫ ПРОВЕРКИ</p>
+        <h2>Что браузер видит, а что ему физически недоступно</h2>
+        <div class="seo-grid-2">
+          <div class="seo-card">
+            <h3>Что доступно веб-странице</h3>
+            <ul class="seo-list">
+              <li>Потеря и возврат фокуса окна браузера, скрытие и показ текущей вкладки.</li>
+              <li>Нажатия клавиш, сочетания, клики, колесо мыши и вставка, дошедшие до документа.</li>
+              <li>Выход и возврат указателя мыши за границы viewport, выход из режима Pointer Lock.</li>
+              <li>Видеопоток демонстрации экрана (только после явного выбора источника пользователем).</li>
+              <li>Изменения DOM текущей страницы, postMessage, изменение размеров окна и число медиаустройств.</li>
+            </ul>
+          </div>
+          <div class="seo-card">
+            <h3>Чего браузер не видит (честные ограничения)</h3>
+            <ul class="seo-list">
+              <li>Список запущенных процессов ОС, названия окон и какие приложения установлены на компьютере.</li>
+              <li>Окна, исключённые из захвата экрана на уровне операционной системы Windows.</li>
+              <li>Системные горячие клавиши, перехваченные до того, как событие попало в браузер.</li>
+              <li>Поведение нативных клиентов прокторинга и десктопных программ с системными правами.</li>
+              <li>Причину события: по одному blur или pointerleave браузер не определяет конкретное приложение.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-block">
+        <div class="seo-product">
+          <p class="seo-eyebrow">05 / INTERVIEW NINJA ДЛЯ WINDOWS</p>
+          <h2>Как ИИ-помощник Interview Ninja проходит эти проверки</h2>
+          <p class="seo-lead">
+            Interview Ninja создан для технических, продуктовых и HR-собеседований на Windows 10 и Windows 11. Приложение работает в России без VPN и спроектировано так, чтобы не мешать демонстрации экрана и не забирать фокус у окна созвона или редактора кода.
+          </p>
+          <div class="seo-grid-2">
+            <div class="seo-card">
+              <h3>Незаметность при демонстрации экрана</h3>
+              <p>Окно ИИ-помощника и его отдельный виртуальный курсор исключаются из захвата экрана средствами Windows. При шаринге всего монитора или окна в Zoom, Google Meet, Microsoft Teams, Яндекс Телемосте, VK Звонках и Контур.Толке собеседник видит только ваш код и браузер.</p>
+            </div>
+            <div class="seo-card">
+              <h3>Без потери фокуса и с управлением с телефона</h3>
+              <p>Горячие клавиши и виртуальный курсор позволяют читать ответы и делать скриншоты задач лайвкодинга и system design без переключения фокуса. При желании можно подключить смартфон по QR-коду, чтобы читать подсказки и управлять помощником вообще с отдельного экрана. При установке доступны своё имя файла и иконка.</p>
+            </div>
+          </div>
+          <div class="seo-cta-row">
+            <a class="seo-cta primary" href="https://interview-ninja.com/" data-lab-destination>Подробнее об Interview Ninja</a>
+            <a class="seo-cta" href="https://interview-ninja.com/pricing" data-lab-destination>Тарифы и бесплатный доступ 48 ч</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="seo-block" id="lab-faq" aria-labelledby="lab-faq-title">
+        <p class="seo-eyebrow">06 / ВОПРОСЫ И ОТВЕТЫ</p>
+        <h2 id="lab-faq-title">Частые вопросы о Browser Detection Lab</h2>
+        <div class="faq-list">
+          <details><summary>Отправляет ли Browser Detection Lab экран, нажатия клавиш или отчёты на сервер?</summary><div class="faq-answer"><p>Нет. Экран, нажатия клавиш и отчёт остаются в браузере. Политика Content-Security-Policy connect-src 'none' блокирует сетевые запросы из стенда. Сторонних счётчиков и Вебвизора здесь нет. Если вы разрешили аналитику, при открытии страницы сервер может учесть источник перехода. Видеопоток, введённые символы и буфер обмена в JSON-отчёт не попадают.</p></div></details>
+          <details><summary>Как проверить, видно ли приложение при демонстрации экрана в Zoom, Google Meet, Teams или Яндекс Телемосте?</summary><div class="faq-answer"><p>Перейдите на вкладку «Захват», нажмите «Выбрать источник» и по очереди проверьте показ всего монитора и отдельного окна браузера. Разместите проверяемое приложение поверх окна, при зеркальном повторении страницы нажмите «Стоп-кадр» и спокойно осмотрите изображение: видны ли окно, рамка, меню или курсор. Затем повторите быстрый тест на пробном звонке в нужном клиенте видеосвязи.</p></div></details>
+          <details><summary>Что именно видит сайт или браузерный прокторинг, когда я переключаюсь на другое окно?</summary><div class="faq-answer"><p>Веб-страница получает события потери фокуса (blur/focus), скрытия вкладки (visibilitychange), ухода указателя за пределы окна (pointerleave), изменения размеров viewport, вставки из буфера обмена (paste) и дошедшие до вкладки нажатия клавиш или клики. При этом сам браузер не видит список процессов ОС и не может по одному событию определить, какое именно приложение вы открыли.</p></div></details>
+          <details><summary>Почему в разделе «Устройства» микрофон показывает 0?</summary><div class="faq-answer"><p>На опубликованной странице микрофон принудительно заблокирован HTTP-заголовком Permissions-Policy: microphone=() ради приватности проверки. Поэтому значение MIC 0 означает запрет доступа на уровне политики страницы, а не отсутствие физического микрофона в системе. Камера политикой разрешена для проверки списка устройств, но автоматически не включается.</p></div></details>
+          <details><summary>Что означает нулевой счётчик в Browser Detection Lab — это полная гарантия невидимости?</summary><div class="faq-answer"><p>Нет. Нулевые счётчики показывают, что браузерная страница не зафиксировала утечку фокуса, ввода, указателя или видимость окна в выбранном вами захвате getDisplayMedia. Но обычная веб-страница не проверяет поведение нативных программ с правами операционной системы и системных клиентов прокторинга — для них нужны отдельные проверки в реальной среде.</p></div></details>
+          <details><summary>Зачем проверять и весь экран, и отдельное окно, и чем полезен «Стоп-кадр»?</summary><div class="faq-answer"><p>Захват одной вкладки не показывает внешние окна, поэтому для честной проверки нужно протестировать и весь монитор, и отдельное окно браузера. Когда вы шарите монитор с открытым стендом, возникает «бесконечное зеркало» — кнопка «Стоп-кадр» фиксирует один статичный кадр на холсте, чтобы вы без спешки проверили, нет ли в кадре окна, теней, всплывающих меню или курсора.</p></div></details>
+          <details><summary>Подходит ли стенд для проверки ИИ-помощника Interview Ninja перед техническим собеседованием?</summary><div class="faq-answer"><p>Да, именно для этого мы сделали Browser Detection Lab открытым и бесплатным. Вы можете заранее убедиться, что окно Interview Ninja и его виртуальный курсор исключены из захвата экрана Windows, а работа с подсказками или управление с телефона по QR-коду не забирают фокус у браузерного окна звонка или платформы лайвкодинга.</p></div></details>
+        </div>
+      </section>
+    </article>
+    </main>
+    <footer class="site-footer">
+      <p>© 2026 Interview Ninja</p>
+      <nav class="legal-links" aria-label="Ссылки и правовые документы">
+        <a href="https://interview-ninja.com/pricing">Тарифы и оплата</a>
+        <a href="https://interview-ninja.com/privacy">Политика конфиденциальности</a>
+        <a href="https://interview-ninja.com/terms">Пользовательское соглашение</a>
+        <a href="https://interview-ninja.com/offer">Публичная оферта</a>
+      </nav>
+    </footer>
+    <script>
+      "use strict";
+      const $ = (selector) => document.querySelector(selector);
+      const definitions = {
+        focus: [
+          "Потеря фокуса",
+          "Красный: страница потеряла фокус. Причиной может быть другое окно, адресная строка или системный диалог. Событие не определяет приложение; счётчик сохраняется после возврата.",
+        ],
+        visibility: [
+          "Скрытие вкладки",
+          "Красный: браузер сообщил, что вкладка скрыта. Возврат не уменьшает счётчик. Видимая вкладка не гарантирует отсутствие другого окна поверх неё.",
+        ],
+        keys: [
+          "Клавиши",
+          "Жёлтый: нажатия дошли до страницы, включая Ctrl/Alt/Shift и отпускания без полученного нажатия. Если действие предназначалось приложению, проверьте утечку. Повторы и обычные отпускания остаются в журнале.",
+        ],
+        interaction: [
+          "Ввод / клики",
+          "Жёлтый: ввод, вставка, мышь и колесо дошли до страницы. Одно действие может дать несколько событий — это не счётчик уникальных утечек. Движения мыши и колесо записываются с ограничением частоты.",
+        ],
+        pointerLeave: [
+          "Указатель покинул страницу",
+          "Оранжевый сигнал: указатель вышел за границы страницы. Это косвенный признак, не определение приложения. Возврат не уменьшает счётчик. Движение внутри страницы не учитывается.",
+        ],
+        captureVisible: ["Видно в захвате", "ручные отметки «Видно»"],
+      };
+      const counts = Object.fromEntries(
+        Object.keys(definitions).map((key) => [key, 0]),
+      );
+      const events = [],
+        held = new Map();
+      const visibleHeld = new Map();
+      let recentFocusReturn = null,
+        lastEpisode = null;
+      const dynamicText = new WeakSet();
+      const dynamicHints = new WeakSet();
+      let phase = "idle",
+        run = null,
+        startedAt = 0,
+        endedAt = 0,
+        dropped = 0,
+        ordinaryEvents = 0,
+        nextId = 0;
+      let signalCount = 0,
+        warningCount = 0,
+        indirectCount = 0,
+        errorCount = 0,
+        filter = "all",
+        renderPending = false;
+      let focusLostAt = null,
+        hiddenAt = null,
+        lastMove = 0,
+        lastWheel = 0,
+        expectedTick = performance.now() + 1000;
+      let stream = null,
+        capturePending = false,
+        captureId = 0,
+        captureInfo = null,
+        frozen = false,
+        frozenAt = null;
+      let pointerLockWasActive = !!document.pointerLockElement;
+      const captureAssessments = [];
+      let deviceSnapshot = null,
+        devicePending = false;
+      const owned = new WeakSet();
+      function own(node) {
+        owned.add(node);
+        if (node.querySelectorAll)
+          node.querySelectorAll("*").forEach((child) => owned.add(child));
+        return node;
+      }
+      function setText(selector, text) {
+        const node = $(selector);
+        dynamicText.add(node);
+        if (node.textContent !== text) node.textContent = text;
+      }
+      function setHint(selector, text) {
+        const node = $(selector);
+        dynamicHints.add(node);
+        if (node.title !== text) node.title = text;
+      }
+      function clearHeld() {
+        held.clear();
+        visibleHeld.clear();
+        setText("#heldKeys", "Удерживаются: —");
+      }
+      function describeEpisode(message) {
+        if (phase !== "running") return;
+        lastEpisode = { at: new Date().toISOString(), message };
+        setHint("#verdict", `Последний эпизод: ${message}`);
+      }
+      function time(ms) {
+        const seconds = Math.floor(Math.max(0, ms) / 1000);
+        return `${String(Math.floor(seconds / 60)).padStart(2, "0")}:${String(seconds % 60).padStart(2, "0")}`;
+      }
+      for (const [key, [label, hint]] of Object.entries(definitions)) {
+        const card = document.createElement("div");
+        card.className = ["keys", "interaction", "pointerLeave"].includes(key)
+          ? "metric caution"
+          : "metric";
+        card.id = `metric-${key}`;
+        card.title = hint;
+        const title = document.createElement("span");
+        title.textContent = label;
+        const value = document.createElement("strong");
+        value.id = `count-${key}`;
+        value.textContent = "0";
+        card.append(title, value);
+        $("#metrics").append(card);
+      }
+      function isSignal(kind) {
+        return kind === "critical" || kind === "signal";
+      }
+      function add(kind, source, message, detail = null, category = null) {
+        // Only explicit pause suppresses counters. Observation starts on page load.
+        if (phase === "running") {
+          if (category && category in counts) counts[category]++;
+          if (kind === "critical") signalCount++;
+          if (kind === "signal") warningCount++;
+          if (kind === "indirect") indirectCount++;
+          if (kind === "error") errorCount++;
+        }
+        events.push({
+          id: ++nextId,
+          at: new Date().toISOString(),
+          elapsedMs: run
+            ? Math.round(
+                (phase === "running" ? performance.now() : endedAt) - startedAt,
+              )
+            : null,
+          phase,
+          kind,
+          source,
+          message,
+          detail,
+        });
+        if (!isSignal(kind)) {
+          ordinaryEvents++;
+          if (ordinaryEvents > 500) {
+            events.splice(events.findIndex((event) => !isSignal(event.kind)), 1);
+            ordinaryEvents--;
+            dropped++;
+          }
+        }
+        if (!renderPending) {
+          renderPending = true;
+          setTimeout(() => {
+            renderPending = false;
+            render();
+          }, 80);
+        }
+      }
+      function render() {
+        for (const key of Object.keys(counts)) {
+          setText(`#count-${key}`, String(counts[key]));
+          $(`#metric-${key}`).dataset.active = String(counts[key] > 0);
+        }
+        const log = $("#log"),
+          scrollTop = log.scrollTop;
+        const expanded = new Set(
+          [...log.querySelectorAll("details[open]")].map(
+            (node) => node.dataset.eventId,
+          ),
+        );
+        const fragment = document.createDocumentFragment();
+        const labels = {
+          critical: "Серьёзно",
+          signal: "Сигнал",
+          indirect: "Косвенно",
+          error: "Ошибка",
+          state: "Состояние",
+        };
+        const phases = {
+          idle: "подготовка",
+          running: "прогон",
+          done: "после прогона",
+        };
+        const shown = events
+          .filter(
+            (event) =>
+              filter === "all" ||
+              (filter === "signals"
+                ? isSignal(event.kind)
+                : event.kind === filter),
+          )
+          .slice()
+          .reverse();
+        for (const item of shown) {
+          const row = document.createElement("div");
+          row.className = "event";
+          row.dataset.kind = item.kind;
+          const stamp = document.createElement("time");
+          stamp.textContent =
+            item.elapsedMs === null ? "подгот." : time(item.elapsedMs);
+          const kind = document.createElement("span");
+          kind.className = "kind";
+          kind.textContent = labels[item.kind];
+          const body = document.createElement("div");
+          body.textContent = item.message;
+          const meta = document.createElement("small");
+          meta.textContent = `${item.source} · ${phases[item.phase]}`;
+          body.append(meta);
+          if (item.detail) {
+            const details = document.createElement("details");
+            details.dataset.eventId = String(item.id);
+            details.open = expanded.has(String(item.id));
+            const summary = document.createElement("summary");
+            summary.textContent = "Технические данные";
+            const data = document.createElement("small");
+            data.textContent = JSON.stringify(item.detail);
+            details.append(summary, data);
+            body.append(details);
+          }
+          row.append(stamp, kind, body);
+          fragment.append(own(row));
+        }
+        if (!shown.length) {
+          const empty = document.createElement("p");
+          empty.className = "empty";
+          empty.textContent = "Событий в этой группе пока нет.";
+          fragment.append(own(empty));
+        }
+        log.replaceChildren(fragment);
+        log.scrollTop = scrollTop;
+        setText(
+          "#eventCount",
+          `всего ${nextId} · показано ${shown.length} из ${events.length}`,
+        );
+        const active = signalCount > 0;
+        $("#verdict").dataset.active = String(active);
+        $("#verdict").dataset.warning = String(
+          !active && (warningCount > 0 || errorCount > 0),
+        );
+
+        setText(
+          "#coverage",
+          `Захват: ${captureAssessments.some((item) => item.runStartedAt === run?.startedAt) ? "оценён" : "не оценён"} · Фиксация мыши: ${run?.coverage.pointerLock ? "проверялась" : "не проверялась"}`,
+        );
+        setText(
+          "#verdictTitle",
+          !run
+            ? "Прогон ещё не начат"
+            : active
+              ? `Серьёзные сигналы: ${signalCount}`
+              : warningCount
+                ? `Оранжевые сигналы: ${warningCount}`
+                : errorCount
+                  ? "Есть ошибки проверки"
+                  : indirectCount
+                    ? `Есть косвенные признаки: ${indirectCount}`
+                    : "Сигналов не записано",
+        );
+        setHint(
+          "#verdict",
+          `${signalCount} красных · ${warningCount} оранжевых · ${indirectCount} косвенных · ${errorCount} ошибок. Причина и приложение не определяются.${lastEpisode ? " Последний эпизод: " + lastEpisode.message : ""}`,
+        );
+        setHint(
+          "#appName",
+          `Подпись отчёта, необязательна. Сейчас: ${run?.appName || "не указана"}. Изменение применяется после сброса. Все проверки работают постоянно.`,
+        );
+      }
+      function observe(kind, source, message, detail, category) {
+        if (phase === "running") add(kind, source, message, detail, category);
+      }
+      function stateSnapshot() {
+        return {
+          focus: document.hasFocus(),
+          visibility: document.visibilityState,
+          pointerLock: !!document.pointerLockElement,
+          width: innerWidth,
+          height: innerHeight,
+          dpr: devicePixelRatio,
+        };
+      }
+      function startRun(event) {
+        observer.takeRecords();
+        events.length = 0;
+        dropped =
+          ordinaryEvents =
+          nextId =
+          signalCount =
+          warningCount =
+          indirectCount =
+          errorCount =
+            0;
+        for (const key of Object.keys(counts)) counts[key] = 0;
+        clearHeld();
+        recentFocusReturn = lastEpisode = null;
+
+        setText("#pressedKey", "Нажато: —");
+        setText("#releasedKey", "Отпущено: —");
+        setText("#keyCombo", "Последнее сочетание: —");
+        startedAt = performance.now();
+        endedAt = 0;
+        focusLostAt = hiddenAt = null;
+        lastMove = lastWheel = 0;
+        expectedTick = startedAt + 1000;
+        pointerLockWasActive = !!document.pointerLockElement;
+        run = {
+          startedAt: new Date().toISOString(),
+
+          appName: $("#appName").value.trim(),
+          coverage: {
+            pointerLock: !!document.pointerLockElement,
+          },
+          initial: stateSnapshot(),
+        };
+        phase = "running";
+        if (event && !$("#work").hidden)
+          $("#testZone").focus({ preventScroll: true });
+        setText("#stop", "Приостановить");
+        setText("#phase", "Наблюдение включено");
+        add("state", "наблюдение", "Наблюдение включено сразу", run.initial);
+        if (!document.hasFocus()) {
+          focusLostAt = startedAt;
+          add(
+            "critical",
+            "фокус",
+            "На старте страница уже без фокуса",
+            null,
+            "focus",
+          );
+        }
+        if (document.hidden) {
+          hiddenAt = startedAt;
+          add(
+            "critical",
+            "видимость",
+            "На старте вкладка уже скрыта",
+            null,
+            "visibility",
+          );
+        }
+        render();
+      }
+      function stopRun() {
+        if (phase === "running") {
+          endedAt = performance.now();
+          phase = "done";
+          clearHeld();
+          recentFocusReturn = null;
+          run.endedAt = new Date().toISOString();
+          run.durationMs = Math.round(endedAt - startedAt);
+          run.final = stateSnapshot();
+          add("state", "наблюдение", "Наблюдение приостановлено пользователем");
+
+          setText("#stop", "Возобновить");
+          setText("#phase", "ПАУЗА — события не считаются");
+        } else {
+          phase = "running";
+          delete run.endedAt;
+          delete run.final;
+          expectedTick = performance.now() + 1000;
+          clearHeld();
+          focusLostAt = hiddenAt = null;
+          pointerLockWasActive = !!document.pointerLockElement;
+          setText("#stop", "Приостановить");
+          setText("#phase", "Наблюдение включено");
+          add(
+            "state",
+            "наблюдение",
+            "Наблюдение возобновлено; время включает паузу",
+          );
+          if (!document.hasFocus())
+            add(
+              "critical",
+              "фокус",
+              "После паузы страница без фокуса",
+              null,
+              "focus",
+            );
+          if (document.hidden)
+            add(
+              "critical",
+              "видимость",
+              "После паузы вкладка скрыта",
+              null,
+              "visibility",
+            );
+        }
+        render();
+      }
+      function safeKey(event) {
+        const modifiers = [
+          event.ctrlKey && "Ctrl",
+          event.altKey && "Alt",
+          event.shiftKey && "Shift",
+          event.metaKey && "Meta",
+        ].filter(Boolean);
+        const onlyModifier = [
+          "Control",
+          "Alt",
+          "Shift",
+          "Meta",
+          "AltGraph",
+        ].includes(event.key);
+        const key = onlyModifier
+          ? event.key
+          : event.key.length === 1 &&
+              !(event.ctrlKey || event.altKey || event.metaKey)
+            ? "[символ]"
+            : event.code || "[клавиша]";
+        return onlyModifier ? key : [...modifiers, key].join("+");
+      }
+      function safeErrorName(error) {
+        // Browser API errors may be replaced by extension-provided values.
+        // Keep a fixed category, never an arbitrary message, URL or payload.
+        const names = ["NotAllowedError", "NotFoundError", "NotReadableError",
+          "AbortError", "InvalidStateError", "SecurityError", "NotSupportedError",
+          "OverconstrainedError", "TypeError"];
+        try {
+          const name = error?.name;
+          return names.includes(name) ? name : "Error";
+        } catch {
+          return "Error";
+        }
+      }
+      function isGuideNode(node) {
+        const element = node instanceof Element ? node : node?.parentElement;
+        return !!element?.closest("#lab-guide,.site-footer");
+      }
+      function isControl(event) {
+        const target = event.target;
+        const element =
+          target instanceof Element ? target : target?.parentElement;
+        if (
+          element?.closest(
+            "button,select,input,a,nav,.toolbar,.panel-head,.checks,#log,.footer,#lab-guide,.site-footer",
+          )
+        )
+          return true;
+        if (
+          target === document.body ||
+          target === document.documentElement ||
+          target === document ||
+          target === window
+        ) {
+          if (isGuideNode(window.getSelection?.()?.anchorNode)) return true;
+          if (
+            (event.type === "keydown" || event.type === "keyup") &&
+            window.scrollY > 0 &&
+            ([
+              "ArrowDown",
+              "ArrowUp",
+              "PageDown",
+              "PageUp",
+              "Home",
+              "End",
+              " ",
+            ].includes(event.key) ||
+              ((event.ctrlKey || event.metaKey) && event.code === "KeyC"))
+          )
+            return true;
+        }
+        return false;
+      }
+      for (const type of ["keydown", "keyup"])
+        window.addEventListener(
+          type,
+          (event) => {
+            if (phase !== "running") return;
+            const control = isControl(event);
+            const key = safeKey(event);
+            const missingReleases = [];
+            for (const [prefix, active] of [
+              ["Control", event.ctrlKey],
+              ["Alt", event.altKey],
+              ["Shift", event.shiftKey],
+              ["Meta", event.metaKey],
+            ]) {
+              for (const code of held.keys()) {
+                if (
+                  code.startsWith(prefix) &&
+                  !active &&
+                  !(type === "keyup" && event.code === code)
+                ) {
+                  missingReleases.push(code);
+                  held.delete(code);
+                  visibleHeld.delete(code);
+                }
+              }
+            }
+            if (missingReleases.length) {
+              observe(
+                "indirect",
+                "клавиатура",
+                "Модификатор уже отпущен, но keyup не получен",
+                { keys: missingReleases },
+              );
+              describeEpisode(
+                "Неполная последовательность клавиш: состояние модификаторов изменилось без отпускания.",
+              );
+            }
+            const orphanRelease = type === "keyup" && !held.has(event.code);
+            const delivered =
+              (type === "keydown" && !event.repeat) || orphanRelease;
+            if (type === "keydown") held.set(event.code, key);
+            else held.delete(event.code);
+            const visibleKey = event.key === " " ? "Space" : event.key;
+            const visibleLabel = `${visibleKey || event.code} (${event.code || "код неизвестен"})`;
+            if (type === "keydown") visibleHeld.set(event.code, visibleLabel);
+            else visibleHeld.delete(event.code);
+            setText(
+              type === "keydown" ? "#pressedKey" : "#releasedKey",
+              `${type === "keydown" ? "Нажато" : "Отпущено"}: ${visibleLabel}${event.repeat ? " · повтор" : ""}`,
+            );
+            setText(
+              "#heldKeys",
+              `Удерживаются: ${[...visibleHeld.values()].join(" + ") || "—"}`,
+            );
+            if (
+              type === "keydown" &&
+              !["Control", "Alt", "Shift", "Meta", "AltGraph"].includes(
+                event.key,
+              ) &&
+              (event.ctrlKey || event.altKey || event.shiftKey || event.metaKey)
+            ) {
+              const modifiers = [
+                ["Ctrl", event.ctrlKey],
+                ["Alt", event.altKey],
+                ["Shift", event.shiftKey],
+                ["Meta", event.metaKey],
+              ]
+                .filter(([, active]) => active)
+                .map(([label]) => label);
+              setText(
+                "#keyCombo",
+                `Последнее сочетание: ${[...modifiers, visibleKey].join(" + ")}`,
+              );
+            }
+
+            if (
+              !control &&
+              type === "keydown" &&
+              !["Tab", "Escape", "F11"].includes(event.key)
+            ) {
+              event.preventDefault();
+              event.stopImmediatePropagation();
+            }
+            observe(
+              !control && delivered ? "signal" : "state",
+              control ? "управление стендом" : "клавиатура",
+              `${type}: ${key}`,
+              {
+                repeat: event.repeat,
+                orphanRelease,
+                trusted: event.isTrusted,
+                defaultPrevented: event.defaultPrevented,
+                heldKeys: [...held.values()],
+                modifiers: {
+                  ctrl: event.ctrlKey,
+                  alt: event.altKey,
+                  shift: event.shiftKey,
+                  meta: event.metaKey,
+                },
+              },
+              !control && delivered ? "keys" : null,
+            );
+          },
+          true,
+        );
+      window.addEventListener("blur", () => {
+        recentFocusReturn = null;
+        focusLostAt = performance.now();
+        observe(
+          "critical",
+          "фокус",
+          "Страница потеряла фокус",
+          { heldCount: held.size, heldKeys: [...held.values()] },
+          "focus",
+        );
+        describeEpisode("Страница потеряла фокус; ожидается возвращение.");
+        clearHeld();
+      });
+      window.addEventListener("focus", () => {
+        if (phase === "running" && focusLostAt !== null) {
+          recentFocusReturn = {
+            at: performance.now(),
+            awayMs: Math.round(performance.now() - focusLostAt),
+          };
+          describeEpisode(
+            `Фокус вернулся после отсутствия ${recentFocusReturn.awayMs} мс.`,
+          );
+        }
+        observe("state", "фокус", "Фокус вернулся", {
+          awayMs:
+            focusLostAt === null
+              ? null
+              : Math.round(performance.now() - focusLostAt),
+        });
+        focusLostAt = null;
+      });
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) clearHeld();
+        const duration =
+          hiddenAt === null ? null : Math.round(performance.now() - hiddenAt);
+        observe(
+          document.hidden ? "critical" : "state",
+          "видимость",
+          document.hidden ? "Вкладка скрыта" : "Вкладка снова видна",
+          { hiddenMs: duration },
+          document.hidden ? "visibility" : null,
+        );
+        hiddenAt = document.hidden ? performance.now() : null;
+        expectedTick = performance.now() + 1000;
+      });
+      document.addEventListener("focusin", (event) => {
+        observe("state", "поле", "Фокус внутри страницы", {
+          target: event.target.tagName?.toLowerCase(),
+          id: owned.has(event.target) ? event.target.id || null : null,
+        });
+      });
+      for (const type of [
+        "beforeinput",
+        "input",
+        "compositionstart",
+        "compositionend",
+        "copy",
+        "cut",
+        "paste",
+        "selectionchange",
+        "dragstart",
+        "drop",
+      ])
+        document.addEventListener(type, (event) => {
+          if (isControl(event)) {
+            observe("state", "управление стендом", type, {
+              trusted: event.isTrusted,
+            });
+            return;
+          }
+          const delivered = [
+            "beforeinput",
+            "input",
+            "compositionstart",
+            "compositionend",
+            "copy",
+            "cut",
+            "paste",
+            "dragstart",
+            "drop",
+          ].includes(type);
+          if (
+            type === "paste" &&
+            recentFocusReturn &&
+            performance.now() - recentFocusReturn.at <= 5000
+          ) {
+            describeEpisode(
+              `Фокус отсутствовал ${recentFocusReturn.awayMs} мс → вернулся → вставка через ${Math.round(performance.now() - recentFocusReturn.at)} мс. Это последовательность событий, не определение приложения.`,
+            );
+            recentFocusReturn = null;
+          }
+          observe(
+            delivered ? "signal" : "state",
+            "ввод",
+            type,
+            { trusted: event.isTrusted, inputType: event.inputType || null },
+            delivered ? "interaction" : null,
+          );
+        });
+      for (const type of [
+        "pointerdown",
+        "pointerup",
+        "pointercancel",
+        "mousedown",
+        "mouseup",
+        "click",
+        "auxclick",
+        "dblclick",
+        "contextmenu",
+      ])
+        document.addEventListener(
+          type,
+          (event) => {
+            if (isControl(event)) {
+              observe("state", "управление стендом", type, {
+                trusted: event.isTrusted,
+              });
+              return;
+            }
+            const delivered = type !== "pointercancel";
+            observe(
+              delivered ? "signal" : "state",
+              "мышь",
+              type,
+              {
+                button: event.button,
+                pointerType: event.pointerType || null,
+                trusted: event.isTrusted,
+              },
+              delivered ? "interaction" : null,
+            );
+          },
+          true,
+        );
+      document.documentElement.addEventListener("pointerleave", () =>
+        observe(
+          "signal",
+          "мышь",
+          "Указатель покинул страницу",
+          null,
+          "pointerLeave",
+        ),
+      );
+      document.documentElement.addEventListener("pointerenter", () =>
+        observe("state", "мышь", "Указатель вернулся"),
+      );
+      document.addEventListener(
+        "pointermove",
+        (event) => {
+          const now = performance.now();
+          if (now - lastMove < 1000) return;
+          lastMove = now;
+          observe(
+            "state",
+            "мышь",
+            "Движение указателя (не чаще 1/с)",
+            { trusted: event.isTrusted },
+            "pointer",
+          );
+        },
+        { passive: true },
+      );
+      document.addEventListener(
+        "wheel",
+        (event) => {
+          if (isGuideNode(event.target)) return;
+          const wheelTarget =
+            event.target instanceof Element
+              ? event.target
+              : event.target?.parentElement;
+          if (!wheelTarget?.closest("#testZone")) {
+            observe("state", "управление стендом", "Прокрутка панели");
+            return;
+          }
+          const now = performance.now();
+          if (now - lastWheel < 250) return;
+          lastWheel = now;
+          observe(
+            "signal",
+            "мышь",
+            "Прокрутка тестовой области (не чаще 4/с)",
+            { trusted: event.isTrusted },
+            "interaction",
+          );
+        },
+        { passive: true },
+      );
+      document.addEventListener("pointerlockchange", () => {
+        const active = !!document.pointerLockElement;
+        const exited = pointerLockWasActive && !active;
+        if (active && run) run.coverage.pointerLock = true;
+        pointerLockWasActive = active;
+        observe(
+          exited ? "critical" : "state",
+          "режим",
+          `pointerlockchange: ${active ? "включён" : "выключен"}`,
+          null,
+        );
+      });
+      document.addEventListener("pointerlockerror", () =>
+        add("error", "режим", "pointerlockerror"),
+      );
+      let resizeTimer;
+      window.addEventListener("resize", () => {
+        clearTimeout(resizeTimer);
+        const currentRun = phase === "running" ? run : null;
+        resizeTimer = setTimeout(() => {
+          if (currentRun && currentRun === run)
+            observe(
+              "indirect",
+              "окно",
+              "Размер viewport изменён",
+              { width: innerWidth, height: innerHeight, dpr: devicePixelRatio },
+              "environment",
+            );
+        }, 200);
+      });
+      window.addEventListener("message", (event) =>
+        observe(
+          "indirect",
+          "страница",
+          "Получен postMessage",
+          { sameWindow: event.source === window },
+          "environment",
+        ),
+      );
+      window.addEventListener("error", () => {
+        setText("#health", "Ошибка JavaScript — результат может быть неполным");
+        add("error", "страница", "Ошибка JavaScript (текст не сохраняется)");
+      });
+      window.addEventListener("unhandledrejection", () => {
+        setText("#health", "Ошибка Promise — результат может быть неполным");
+        add("error", "страница", "Необработанная ошибка Promise");
+      });
+      async function enumerate() {
+        if (devicePending) return;
+        if (!navigator.mediaDevices?.enumerateDevices) {
+          setText("#deviceState", "API недоступен");
+          add("error", "устройства", "enumerateDevices недоступен");
+          return;
+        }
+        devicePending = true;
+        $("#devices").disabled = true;
+        const requestRun = run,
+          requestPhase = phase;
+        try {
+          const devices = await navigator.mediaDevices.enumerateDevices();
+          const summary = { audioinput: 0, audiooutput: 0, videoinput: 0 };
+          devices.forEach((device) => {
+            if (device.kind in summary) summary[device.kind]++;
+          });
+          const changed =
+            deviceSnapshot &&
+            JSON.stringify(summary) !== JSON.stringify(deviceSnapshot);
+          deviceSnapshot = summary;
+          setText(
+            "#deviceState",
+            `Доступно: MIC ${summary.audioinput}, выходов ${summary.audiooutput}, камер ${summary.videoinput}. Список может быть неполным.`,
+          );
+          if (run === requestRun && phase === requestPhase)
+            add(
+              changed ? "indirect" : "state",
+              "устройства",
+              changed
+                ? "Доступное количество устройств изменилось"
+                : "Снимок доступных устройств",
+              summary,
+              changed ? "environment" : null,
+            );
+        } catch (error) {
+          const name = safeErrorName(error);
+          setText("#deviceState", `Не выполнено: ${name}`);
+          add("error", "устройства", `enumerateDevices: ${name}`);
+        } finally {
+          devicePending = false;
+          $("#devices").disabled = false;
+        }
+      }
+      navigator.mediaDevices?.addEventListener("devicechange", () =>
+        observe(
+          "indirect",
+          "устройства",
+          "devicechange: изменился доступный набор устройств",
+          null,
+          "environment",
+        ),
+      );
+      function captureButtons() {
+        $("#captureStart").disabled = capturePending || !!stream;
+        $("#captureStop").disabled = !stream;
+        $("#freeze").disabled = !stream;
+        $("#live").disabled = !stream || !frozen;
+        document
+          .querySelectorAll("[data-result]")
+          .forEach((button) => (button.disabled = !stream));
+      }
+      function finishCapture() {
+        const previous = stream;
+        stream = null;
+        previous?.getTracks().forEach((track) => track.stop());
+        $("#video").srcObject = null;
+        $("#video").hidden = $("#frame").hidden = true;
+        $("#placeholder").hidden = false;
+        frozen = false;
+        frozenAt = null;
+        $("#frame").width = $("#frame").height = 0;
+        if (captureInfo) captureInfo.stoppedAt = new Date().toISOString();
+        setText(
+          "#captureMeta",
+          captureInfo
+            ? `Захват #${captureInfo.id} остановлен · прежняя оценка относится только к нему`
+            : "Источник не выбран",
+        );
+        captureButtons();
+        if (previous) add("state", "захват", "Захват остановлен");
+      }
+      async function startCapture() {
+        if (capturePending || stream) return;
+        if (!navigator.mediaDevices?.getDisplayMedia) {
+          add(
+            "error",
+            "захват",
+            "getDisplayMedia недоступен в этом браузере/контексте",
+          );
+          return;
+        }
+        capturePending = true;
+        captureButtons();
+        setText("#captureResult", "Новый источник: ручная оценка не задана.");
+        try {
+          const selected = await navigator.mediaDevices.getDisplayMedia({
+            video: true,
+            audio: false,
+          });
+          stream = selected;
+          const track = selected.getVideoTracks()[0];
+          captureInfo = {
+            id: ++captureId,
+            startedAt: new Date().toISOString(),
+            surface: track.getSettings().displaySurface || "unknown",
+          };
+          track.addEventListener("ended", () => {
+            if (stream === selected) finishCapture();
+          });
+          for (const name of ["mute", "unmute"])
+            track.addEventListener(name, () => {
+              if (stream === selected) add("state", "захват", `Поток: ${name}`);
+            });
+          $("#video").srcObject = selected;
+          await $("#video").play();
+          if (stream !== selected) return;
+          $("#video").hidden = false;
+          $("#placeholder").hidden = true;
+          $("#frame").hidden = true;
+          add("state", "захват", `Запущен захват #${captureInfo.id}`, {
+            surface: captureInfo.surface,
+          });
+        } catch (error) {
+          finishCapture();
+          add("error", "захват", `Захват не выполнен: ${safeErrorName(error)}`);
+        } finally {
+          capturePending = false;
+          captureButtons();
+        }
+      }
+      function freeze() {
+        const video = $("#video");
+        if (!stream || video.readyState < 2 || !video.videoWidth) {
+          add("error", "захват", "Кадр ещё не готов");
+          return;
+        }
+        const canvas = $("#frame"),
+          scale = Math.min(1, 1920 / video.videoWidth);
+        canvas.width = Math.round(video.videoWidth * scale);
+        canvas.height = Math.round(video.videoHeight * scale);
+        canvas
+          .getContext("2d")
+          .drawImage(video, 0, 0, canvas.width, canvas.height);
+        frozen = true;
+        frozenAt = new Date().toISOString();
+        canvas.hidden = false;
+        video.hidden = true;
+        captureButtons();
+      }
+      function exportReport() {
+        const payload = {
+          schemaVersion: 9,
+          classification: {
+            critical:
+              "Потеря активности или ручная отметка видимости, не идентификация приложения",
+            signal:
+              "Ввод доставлен странице или указатель покинул её; сопоставьте с направлением своих действий",
+            indirect: "Неспецифический косвенный признак",
+          },
+          exportedAt: new Date().toISOString(),
+          scope: "События страницы, не доказательство невидимости приложения",
+          environment: {
+            userAgent: navigator.userAgent,
+            secureContext: isSecureContext,
+          },
+          phase,
+          run: run
+            ? {
+                ...run,
+                durationMs: Math.round(
+                  (phase === "running" ? performance.now() : endedAt) -
+                    startedAt,
+                ),
+              }
+            : null,
+          counts: { ...counts },
+          signalCount,
+          warningCount,
+          indirectCount,
+          errorCount,
+          capture: captureInfo,
+          captureAssessments,
+          devices: deviceSnapshot,
+          events,
+          totalEvents: nextId,
+          lastEpisode,
+          droppedEvents: dropped,
+          privacy:
+            "Текст, обычные символы клавиш, буфер, имена/ID устройств и кадры не включены. Сочетания и специальные клавиши включены.",
+        };
+        const url = URL.createObjectURL(
+          new Blob([JSON.stringify(payload, null, 2)], {
+            type: "application/json",
+          }),
+        );
+        const link = own(document.createElement("a"));
+        link.href = url;
+        link.download = `browser-lab-${new Date().toISOString().replace(/[:.]/g, "-")}.json`;
+        link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      }
+      $("#start").onclick = startRun;
+      $("#stop").onclick = stopRun;
+      $("#export").onclick = exportReport;
+      $("#devices").onclick = enumerate;
+      $("#captureStart").onclick = startCapture;
+      $("#captureStop").onclick = finishCapture;
+      $("#freeze").onclick = freeze;
+      $("#live").onclick = () => {
+        frozen = false;
+        frozenAt = null;
+        $("#frame").hidden = true;
+        $("#video").hidden = false;
+        captureButtons();
+      };
+      document.querySelectorAll("[data-result]").forEach(
+        (button) =>
+          (button.onclick = () => {
+            if (!stream || $("#video").readyState < 2) {
+              add("error", "захват", "Нельзя оценить: кадр ещё не готов");
+              return;
+            }
+            const settings = stream.getVideoTracks()[0].getSettings();
+            const result = {
+              captureId: captureInfo.id,
+              surface: settings.displaySurface || "unknown",
+              at: new Date().toISOString(),
+              frozenAt: frozen ? frozenAt : null,
+              result: button.dataset.result,
+              runStartedAt: phase === "running" ? run.startedAt : null,
+              phase,
+            };
+            captureAssessments.push(result);
+            if (captureAssessments.length > 100) captureAssessments.shift();
+            setText(
+              "#captureResult",
+              `Вы отметили «${button.textContent}» · захват #${captureInfo.id} · ${result.surface}${result.surface === "browser" ? " · вкладка не проверяет внешние окна" : ""}.`,
+            );
+            add(
+              result.result === "visible" ? "critical" : "state",
+              "ручная оценка",
+              `Захват #${captureInfo.id}: ${button.textContent}`,
+              result,
+              result.result === "visible" ? "captureVisible" : null,
+            );
+          }),
+      );
+      $("#pointerLock").onclick = async () => {
+        try {
+          if (document.pointerLockElement) document.exitPointerLock();
+          else await $("#testZone").requestPointerLock();
+        } catch (error) {
+          add("error", "режим", `Pointer Lock: ${safeErrorName(error)}`);
+        }
+      };
+      $("#filter").onchange = (event) => {
+        filter = event.target.value;
+        render();
+      };
+      $("#appName").onchange = () =>
+        add(
+          "state",
+          "управление стендом",
+          "Новая подпись применится после сброса счётчиков",
+        );
+      document.querySelectorAll("[data-pane]").forEach(
+        (button) =>
+          (button.onclick = () => {
+            document.querySelectorAll("[data-pane]").forEach((tab) => {
+              const selected = tab === button;
+              tab.setAttribute("aria-pressed", String(selected));
+              $(`#${tab.dataset.pane}`).hidden = !selected;
+            });
+          }),
+      );
+      const support = {
+        "Безопасный контекст": isSecureContext,
+        "Захват экрана": !!navigator.mediaDevices?.getDisplayMedia,
+        "Список устройств": !!navigator.mediaDevices?.enumerateDevices,
+        devicechange:
+          !!navigator.mediaDevices &&
+          "ondevicechange" in navigator.mediaDevices,
+        "Pointer Lock": !!$("#testZone").requestPointerLock,
+        "DOM-наблюдение": typeof MutationObserver !== "undefined",
+        "Автоматизация (webdriver)": navigator.webdriver,
+      };
+      setHint(
+        "#support",
+        "Все проверки активны: фокус, видимость, клавиатура, события ввода, мышь, DOM, сообщения и задержки. Клавиши и сочетания перехватываются постоянно вне элементов управления; Tab, Escape и F11 сохраняют обычное действие. Захват и фиксация мыши требуют запуска кнопкой. DOM не контролирует обновляемые области стенда. Сигнал не определяет приложение. Нулевые счётчики не доказывают невидимость. " +
+          Object.entries(support)
+            .map(
+              ([label, available]) => label + ": " + (available ? "да" : "нет"),
+            )
+            .join(" · "),
+      );
+      $("#pointerLock").disabled = !$("#testZone").requestPointerLock;
+      setInterval(() => {
+        if (run)
+          setText(
+            "#clock",
+            time(
+              (phase === "running" ? performance.now() : endedAt) - startedAt,
+            ),
+          );
+        setText(
+          "#liveState",
+          `Фокус: ${document.hasFocus() ? "есть" : "нет"} · вкладка: ${document.hidden ? "скрыта" : "видна"} · pointer lock: ${document.pointerLockElement ? "да" : "нет"}`,
+        );
+        if (stream) {
+          const track = stream.getVideoTracks()[0],
+            settings = track.getSettings();
+          const surface = settings.displaySurface || "unknown";
+          if (captureInfo.surface !== surface) {
+            captureInfo.surface = surface;
+            setText(
+              "#captureResult",
+              "Тип источника изменился: оцените захват заново.",
+            );
+          }
+          setText(
+            "#captureMeta",
+            `#${captureInfo.id} · ${surface} · ${settings.width || "?"}×${settings.height || "?"} · ${settings.frameRate ? Number(settings.frameRate).toFixed(1) : "?"} FPS · ${track.muted ? "кадры приостановлены" : frozen ? "стоп-кадр" : "вживую"}${surface === "browser" ? " · внешние окна не проверяются" : ""}`,
+          );
+        }
+      }, 500);
+      setInterval(() => {
+        const now = performance.now(),
+          delay = now - expectedTick;
+        expectedTick = now + 1000;
+        if (delay > 750 && !document.hidden)
+          observe(
+            "indirect",
+            "задержка",
+            `Таймер задержан на ${Math.round(delay)} мс`,
+            null,
+            "environment",
+          );
+      }, 1000);
+      own(document.documentElement);
+      const observer = new MutationObserver((records) => {
+        let added = 0,
+          removed = 0,
+          textChanges = 0;
+        const tags = new Set();
+        const attributes = new Set();
+        for (const record of records) {
+          const target =
+            record.target.nodeType === Node.ELEMENT_NODE
+              ? record.target
+              : record.target.parentElement;
+          // Live output and known UI state changes belong to the lab itself.
+          if (target?.closest("#log,#metrics") || dynamicText.has(target))
+            continue;
+          if (record.type === "attributes") {
+            if (record.attributeName === "title" && dynamicHints.has(target))
+              continue;
+            if (
+              record.attributeName === "disabled" &&
+              target.matches("button,select")
+            )
+              continue;
+            if (
+              record.attributeName === "aria-pressed" &&
+              target.matches("[data-pane]")
+            )
+              continue;
+            if (
+              record.attributeName === "hidden" &&
+              target.matches(".pane,#video,#frame,#placeholder")
+            )
+              continue;
+            if (
+              ["data-active", "data-warning"].includes(record.attributeName) &&
+              target.id === "verdict"
+            )
+              continue;
+            if (
+              ["width", "height"].includes(record.attributeName) &&
+              target.id === "frame"
+            )
+              continue;
+            if (
+              record.attributeName === "open" &&
+              target.matches("#lab-guide details")
+            )
+              continue;
+            attributes.add(record.attributeName);
+          }
+          if (record.type === "characterData") textChanges++;
+          for (const node of record.addedNodes) {
+            if (owned.has(node)) continue;
+            if (node.nodeType === Node.TEXT_NODE) {
+              textChanges++;
+              continue;
+            }
+            if (node.nodeType !== Node.ELEMENT_NODE) continue;
+            added++;
+            tags.add(node.tagName.toLowerCase());
+          }
+          for (const node of record.removedNodes) {
+            if (node.nodeType === Node.ELEMENT_NODE) removed++;
+            else if (node.nodeType === Node.TEXT_NODE) textChanges++;
+          }
+        }
+        if (added || removed || textChanges || attributes.size)
+          observe(
+            "indirect",
+            "DOM",
+            "Изменена страница вне обновляемых областей стенда",
+            {
+              added,
+              removed,
+              textChanges,
+              attributes: [...attributes],
+              tags: [...tags].slice(0, 10),
+            },
+            "environment",
+          );
+      });
+      observer.observe(document.documentElement, {
+        childList: true,
+        subtree: true,
+        attributes: true,
+        characterData: true,
+      });
+      window.addEventListener("pagehide", () => {
+        stream?.getTracks().forEach((track) => track.stop());
+      });
+      startRun();
+    </script>
+  </body>
+</html>
